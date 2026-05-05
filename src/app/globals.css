@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-black: #1a1a1a;
+  --brand-red: #b31942;
+  --brand-white: #f5f0e8;
+  --brand-gray: #888680;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-inter), sans-serif;
+  background-color: var(--brand-white);
+  color: var(--brand-black);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-anton), sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+}
