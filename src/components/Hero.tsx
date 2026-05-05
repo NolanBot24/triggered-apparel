@@ -3,23 +3,25 @@ import Link from "next/link";
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden bg-brand-black">
-      {/* Background texture/pattern */}
-      <div className="absolute inset-0 opacity-[0.03]">
-        <div
-          className="w-full h-full"
-          style={{
-            backgroundImage:
-              "repeating-linear-gradient(0deg, transparent, transparent 2px, #fff 2px, #fff 3px), repeating-linear-gradient(90deg, transparent, transparent 2px, #fff 2px, #fff 3px)",
-            backgroundSize: "60px 60px",
-          }}
-        />
-      </div>
+      {/* Background Video */}
+      <video
+        autoPlay
+        muted
+        loop
+        playsInline
+        className="absolute inset-0 w-full h-full object-cover"
+      >
+        <source src="/hero-video.mp4" type="video/mp4" />
+      </video>
+
+      {/* Dark overlay for readability */}
+      <div className="absolute inset-0 bg-gradient-to-r from-brand-black/70 via-brand-black/50 to-brand-black/70" />
+
+      {/* Subtle vignette */}
+      <div className="absolute inset-0 bg-gradient-to-t from-brand-black/60 via-transparent to-brand-black/20" />
 
       {/* Diagonal red accent */}
       <div className="absolute top-0 right-0 w-1/3 h-full bg-brand-red/10 skew-x-12 origin-top-right" />
-
-      {/* Subtle vignette */}
-      <div className="absolute inset-0 bg-gradient-to-t from-brand-black/60 via-transparent to-brand-black/30" />
 
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
         {/* Top badge */}
